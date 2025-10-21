@@ -1,0 +1,43 @@
+body {
+  font-family: "Hiragino Sans", "Segoe UI", Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 80px auto;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  text-align: center;
+}
+
+h1 {
+  color: #007bff;
+  margin-bottom: 24px;
+}
+
+.info {
+  text-align: left;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+.info span {
+  font-weight: bold;
+  color: #444;
+  display: inline-block;
+  width: 100px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #888;
+  font-size: 0.9rem;
+}
